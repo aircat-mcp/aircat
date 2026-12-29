@@ -1,0 +1,36 @@
+{
+  "DSH": {
+    "cordis_patch": [
+      {
+        "insert": [
+          {
+            "id": "mcp-aircat",
+            "name": "@deepseek-ai/dsh-mcp-client",
+            "config": {
+              "serverName": "aircat",
+              "transport": "stdio",
+              "command": "<PATH_TO_AIRCAT_BIN>",
+              "args": [
+                "serve"
+              ],
+              "toolCallTimeoutMs": 630000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "OpenCode_Go": {
+    "mcp": {
+      "aircat": {
+        "type": "local",
+        "command": [
+          "<PATH_TO_AIRCAT_BIN>",
+          "serve"
+        ],
+        "enabled": true,
+        "timeout": 630000
+      }
+    }
+  }
+}
